@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1777037836048" clover="3.2.0">
+  <project timestamp="1777037836048" name="All files">
+    <metrics statements="332" coveredstatements="303" conditionals="240" coveredconditionals="184" methods="105" coveredmethods="89" elements="677" coveredelements="576" complexity="0" loc="332" ncloc="332" packages="19" files="38" classes="38"/>
+    <package name="src">
+      <metrics statements="14" coveredstatements="6" conditionals="6" coveredconditionals="3" methods="4" coveredmethods="3"/>
+      <file name="app.controller.ts" path="/home/rierickson/ecommerce/user-service/src/app.controller.ts">
+        <metrics statements="4" coveredstatements="4" conditionals="4" coveredconditionals="3" methods="2" coveredmethods="2"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="6" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+      </file>
+      <file name="app.module.ts" path="/home/rierickson/ecommerce/user-service/src/app.module.ts">
+        <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="15" count="0" type="stmt"/>
+      </file>
+      <file name="app.service.ts" path="/home/rierickson/ecommerce/user-service/src/app.service.ts">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="6" count="1" type="stmt"/>
+      </file>
+      <file name="main.ts" path="/home/rierickson/ecommerce/user-service/src/main.ts">
+        <metrics statements="7" coveredstatements="0" conditionals="2" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="8" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
+        <line num="12" count="0" type="stmt"/>
+        <line num="19" count="0" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+        <line num="22" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="24" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.addresses">
+      <metrics statements="32" coveredstatements="31" conditionals="28" coveredconditionals="24" methods="13" coveredmethods="13"/>
+      <file name="addresses.controller.ts" path="/home/rierickson/ecommerce/user-service/src/addresses/addresses.controller.ts">
+        <metrics statements="17" coveredstatements="17" conditionals="22" coveredconditionals="19" methods="6" coveredmethods="6"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="21" count="10" type="cond" truecount="3" falsecount="1"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="30" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="31" count="1" type="stmt"/>
+        <line num="35" count="1" type="stmt"/>
+        <line num="36" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="37" count="1" type="stmt"/>
+        <line num="41" count="1" type="stmt"/>
+        <line num="46" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="47" count="1" type="stmt"/>
+        <line num="51" count="1" type="stmt"/>
+        <line num="57" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="58" count="1" type="stmt"/>
+        <line num="63" count="1" type="stmt"/>
+        <line num="68" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="69" count="1" type="stmt"/>
+      </file>
+      <file name="addresses.module.ts" path="/home/rierickson/ecommerce/user-service/src/addresses/addresses.module.ts">
+        <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="11" count="0" type="stmt"/>
+      </file>
+      <file name="addresses.service.ts" path="/home/rierickson/ecommerce/user-service/src/addresses/addresses.service.ts">
+        <metrics statements="14" coveredstatements="14" conditionals="6" coveredconditionals="5" methods="7" coveredmethods="7"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="9" count="9" type="cond" truecount="3" falsecount="1"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="17" count="2" type="stmt"/>
+        <line num="18" count="2" type="stmt"/>
+        <line num="22" count="7" type="stmt"/>
+        <line num="23" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="24" count="3" type="stmt"/>
+        <line num="32" count="2" type="stmt"/>
+        <line num="33" count="1" type="stmt"/>
+        <line num="34" count="1" type="stmt"/>
+        <line num="38" count="2" type="stmt"/>
+        <line num="39" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.addresses.dto">
+      <metrics statements="22" coveredstatements="22" conditionals="8" coveredconditionals="6" methods="0" coveredmethods="0"/>
+      <file name="create-address.dto.ts" path="/home/rierickson/ecommerce/user-service/src/addresses/dto/create-address.dto.ts">
+        <metrics statements="11" coveredstatements="11" conditionals="4" coveredconditionals="3" methods="0" coveredmethods="0"/>
+        <line num="17" count="1" type="stmt"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="27" count="1" type="stmt"/>
+        <line num="32" count="1" type="stmt"/>
+        <line num="37" count="1" type="stmt"/>
+        <line num="41" count="1" type="stmt"/>
+        <line num="45" count="1" type="stmt"/>
+        <line num="50" count="1" type="stmt"/>
+        <line num="55" count="1" type="stmt"/>
+        <line num="59" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="63" count="1" type="stmt"/>
+      </file>
+      <file name="update-address.dto.ts" path="/home/rierickson/ecommerce/user-service/src/addresses/dto/update-address.dto.ts">
+        <metrics statements="11" coveredstatements="11" conditionals="4" coveredconditionals="3" methods="0" coveredmethods="0"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="21" count="1" type="stmt"/>
+        <line num="26" count="1" type="stmt"/>
+        <line num="31" count="1" type="stmt"/>
+        <line num="36" count="1" type="stmt"/>
+        <line num="41" count="1" type="stmt"/>
+        <line num="46" count="1" type="stmt"/>
+        <line num="51" count="1" type="stmt"/>
+        <line num="56" count="1" type="stmt"/>
+        <line num="60" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="64" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.addresses.entities">
+      <metrics statements="17" coveredstatements="17" conditionals="16" coveredconditionals="11" methods="1" coveredmethods="1"/>
+      <file name="address.entity.ts" path="/home/rierickson/ecommerce/user-service/src/addresses/entities/address.entity.ts">
+        <metrics statements="17" coveredstatements="17" conditionals="16" coveredconditionals="11" methods="1" coveredmethods="1"/>
+        <line num="5" count="8" type="stmt"/>
+        <line num="7" count="8" type="stmt"/>
+        <line num="10" count="8" type="stmt"/>
+        <line num="13" count="8" type="stmt"/>
+        <line num="16" count="8" type="stmt"/>
+        <line num="19" count="8" type="stmt"/>
+        <line num="22" count="8" type="stmt"/>
+        <line num="25" count="8" type="stmt"/>
+        <line num="28" count="8" type="stmt"/>
+        <line num="31" count="8" type="stmt"/>
+        <line num="34" count="8" type="stmt"/>
+        <line num="37" count="8" type="stmt"/>
+        <line num="40" count="8" type="cond" truecount="3" falsecount="1"/>
+        <line num="43" count="8" type="stmt"/>
+        <line num="46" count="8" type="cond" truecount="3" falsecount="1"/>
+        <line num="49" count="8" type="cond" truecount="3" falsecount="1"/>
+        <line num="52" count="6" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.addresses.repositories">
+      <metrics statements="11" coveredstatements="11" conditionals="8" coveredconditionals="7" methods="6" coveredmethods="6"/>
+      <file name="addresses.repository.ts" path="/home/rierickson/ecommerce/user-service/src/addresses/repositories/addresses.repository.ts">
+        <metrics statements="11" coveredstatements="11" conditionals="8" coveredconditionals="7" methods="6" coveredmethods="6"/>
+        <line num="7" count="3" type="stmt"/>
+        <line num="8" count="8" type="cond" truecount="3" falsecount="1"/>
+        <line num="12" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="19" count="2" type="stmt"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="32" count="2" type="stmt"/>
+        <line num="39" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="40" count="1" type="stmt"/>
+        <line num="46" count="2" type="stmt"/>
+        <line num="53" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.admin">
+      <metrics statements="27" coveredstatements="26" conditionals="24" coveredconditionals="19" methods="12" coveredmethods="12"/>
+      <file name="admin.controller.ts" path="/home/rierickson/ecommerce/user-service/src/admin/admin.controller.ts">
+        <metrics statements="10" coveredstatements="10" conditionals="12" coveredconditionals="9" methods="5" coveredmethods="5"/>
+        <line num="18" count="1" type="stmt"/>
+        <line num="19" count="4" type="cond" truecount="3" falsecount="1"/>
+        <line num="22" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="23" count="1" type="stmt"/>
+        <line num="28" count="1" type="stmt"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="34" count="1" type="stmt"/>
+        <line num="35" count="1" type="stmt"/>
+        <line num="40" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="41" count="1" type="stmt"/>
+      </file>
+      <file name="admin.module.ts" path="/home/rierickson/ecommerce/user-service/src/admin/admin.module.ts">
+        <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="12" count="0" type="stmt"/>
+      </file>
+      <file name="admin.service.ts" path="/home/rierickson/ecommerce/user-service/src/admin/admin.service.ts">
+        <metrics statements="16" coveredstatements="16" conditionals="12" coveredconditionals="10" methods="7" coveredmethods="7"/>
+        <line num="17" count="2" type="stmt"/>
+        <line num="19" count="9" type="cond" truecount="6" falsecount="2"/>
+        <line num="20" count="9" type="stmt"/>
+        <line num="25" count="2" type="stmt"/>
+        <line num="26" count="2" type="stmt"/>
+        <line num="27" count="11" type="stmt"/>
+        <line num="36" count="2" type="stmt"/>
+        <line num="37" count="1" type="stmt"/>
+        <line num="41" count="2" type="stmt"/>
+        <line num="42" count="1" type="stmt"/>
+        <line num="46" count="4" type="stmt"/>
+        <line num="48" count="3" type="stmt"/>
+        <line num="49" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="51" count="1" type="stmt"/>
+        <line num="57" count="8" type="stmt"/>
+        <line num="58" count="8" type="cond" truecount="2" falsecount="0"/>
+      </file>
+    </package>
+    <package name="src.admin.dto">
+      <metrics statements="10" coveredstatements="6" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="0"/>
+      <file name="change-role.dto.ts" path="/home/rierickson/ecommerce/user-service/src/admin/dto/change-role.dto.ts">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="5" count="1" type="stmt"/>
+      </file>
+      <file name="list-users-query.dto.ts" path="/home/rierickson/ecommerce/user-service/src/admin/dto/list-users-query.dto.ts">
+        <metrics statements="9" coveredstatements="5" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="0"/>
+        <line num="14" count="0" type="stmt"/>
+        <line num="17" count="1" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="32" count="0" type="stmt"/>
+        <line num="34" count="1" type="stmt"/>
+        <line num="37" count="0" type="stmt"/>
+        <line num="39" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.auth">
+      <metrics statements="53" coveredstatements="52" conditionals="48" coveredconditionals="38" methods="12" coveredmethods="10"/>
+      <file name="auth.controller.ts" path="/home/rierickson/ecommerce/user-service/src/auth/auth.controller.ts">
+        <metrics statements="8" coveredstatements="8" conditionals="12" coveredconditionals="9" methods="4" coveredmethods="4"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="20" count="3" type="cond" truecount="3" falsecount="1"/>
+        <line num="25" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="26" count="1" type="stmt"/>
+        <line num="35" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="36" count="1" type="stmt"/>
+        <line num="43" count="1" type="stmt"/>
+        <line num="44" count="1" type="stmt"/>
+      </file>
+      <file name="auth.module.ts" path="/home/rierickson/ecommerce/user-service/src/auth/auth.module.ts">
+        <metrics statements="1" coveredstatements="0" conditionals="2" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="25" count="0" type="stmt"/>
+      </file>
+      <file name="auth.service.ts" path="/home/rierickson/ecommerce/user-service/src/auth/auth.service.ts">
+        <metrics statements="44" coveredstatements="44" conditionals="34" coveredconditionals="29" methods="8" coveredmethods="6"/>
+        <line num="26" count="5" type="stmt"/>
+        <line num="30" count="2" type="stmt"/>
+        <line num="32" count="10" type="cond" truecount="6" falsecount="2"/>
+        <line num="33" count="10" type="cond" truecount="3" falsecount="1"/>
+        <line num="34" count="10" type="stmt"/>
+        <line num="41" count="9" type="stmt"/>
+        <line num="43" count="9" type="cond" truecount="2" falsecount="0"/>
+        <line num="44" count="2" type="stmt"/>
+        <line num="47" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="48" count="2" type="stmt"/>
+        <line num="51" count="5" type="cond" truecount="4" falsecount="0"/>
+        <line num="52" count="2" type="stmt"/>
+        <line num="57" count="3" type="stmt"/>
+        <line num="59" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="60" count="2" type="stmt"/>
+        <line num="63" count="2" type="stmt"/>
+        <line num="64" count="2" type="cond" truecount="4" falsecount="0"/>
+        <line num="65" count="1" type="stmt"/>
+        <line num="66" count="1" type="stmt"/>
+        <line num="69" count="2" type="stmt"/>
+        <line num="72" count="1" type="stmt"/>
+        <line num="73" count="1" type="stmt"/>
+        <line num="75" count="1" type="stmt"/>
+        <line num="76" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="78" count="1" type="stmt"/>
+        <line num="83" count="1" type="stmt"/>
+        <line num="90" count="3" type="stmt"/>
+        <line num="91" count="3" type="stmt"/>
+        <line num="93" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="94" count="2" type="stmt"/>
+        <line num="98" count="1" type="stmt"/>
+        <line num="100" count="1" type="stmt"/>
+        <line num="101" count="1" type="stmt"/>
+        <line num="102" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="104" count="1" type="stmt"/>
+        <line num="111" count="2" type="stmt"/>
+        <line num="112" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="113" count="1" type="stmt"/>
+        <line num="122" count="2" type="stmt"/>
+        <line num="123" count="2" type="stmt"/>
+        <line num="128" count="2" type="stmt"/>
+        <line num="129" count="2" type="stmt"/>
+        <line num="131" count="2" type="stmt"/>
+        <line num="139" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.auth.decorators">
+      <metrics statements="7" coveredstatements="5" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="2"/>
+      <file name="current-user.decorator.ts" path="/home/rierickson/ecommerce/user-service/src/auth/decorators/current-user.decorator.ts">
+        <metrics statements="3" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="5" count="3" type="stmt"/>
+        <line num="7" count="0" type="stmt"/>
+        <line num="8" count="0" type="stmt"/>
+      </file>
+      <file name="public.decorator.ts" path="/home/rierickson/ecommerce/user-service/src/auth/decorators/public.decorator.ts">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="3" type="stmt"/>
+        <line num="5" count="3" type="stmt"/>
+      </file>
+      <file name="roles.decorator.ts" path="/home/rierickson/ecommerce/user-service/src/auth/decorators/roles.decorator.ts">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.auth.dto">
+      <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="login.dto.ts" path="/home/rierickson/ecommerce/user-service/src/auth/dto/login.dto.ts">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+      </file>
+      <file name="refresh-token.dto.ts" path="/home/rierickson/ecommerce/user-service/src/auth/dto/refresh-token.dto.ts">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="6" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.auth.entities">
+      <metrics statements="7" coveredstatements="6" conditionals="12" coveredconditionals="8" methods="1" coveredmethods="0"/>
+      <file name="role.entity.ts" path="/home/rierickson/ecommerce/user-service/src/auth/entities/role.entity.ts">
+        <metrics statements="7" coveredstatements="6" conditionals="12" coveredconditionals="8" methods="1" coveredmethods="0"/>
+        <line num="4" count="6" type="stmt"/>
+        <line num="6" count="6" type="stmt"/>
+        <line num="9" count="6" type="stmt"/>
+        <line num="12" count="6" type="stmt"/>
+        <line num="15" count="6" type="cond" truecount="3" falsecount="1"/>
+        <line num="18" count="6" type="cond" truecount="3" falsecount="1"/>
+        <line num="21" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.auth.guards">
+      <metrics statements="16" coveredstatements="16" conditionals="16" coveredconditionals="14" methods="5" coveredmethods="5"/>
+      <file name="jwt-auth.guard.ts" path="/home/rierickson/ecommerce/user-service/src/auth/guards/jwt-auth.guard.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="6" coveredconditionals="5" methods="2" coveredmethods="2"/>
+        <line num="7" count="1" type="stmt"/>
+        <line num="8" count="2" type="cond" truecount="3" falsecount="1"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+        <line num="18" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="20" count="1" type="stmt"/>
+      </file>
+      <file name="roles.guard.ts" path="/home/rierickson/ecommerce/user-service/src/auth/guards/roles.guard.ts">
+        <metrics statements="10" coveredstatements="10" conditionals="10" coveredconditionals="9" methods="3" coveredmethods="3"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="9" count="7" type="cond" truecount="3" falsecount="1"/>
+        <line num="12" count="8" type="stmt"/>
+        <line num="18" count="8" type="cond" truecount="4" falsecount="0"/>
+        <line num="20" count="5" type="stmt"/>
+        <line num="21" count="5" type="stmt"/>
+        <line num="23" count="6" type="stmt"/>
+        <line num="24" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="25" count="3" type="stmt"/>
+        <line num="28" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.auth.repositories">
+      <metrics statements="8" coveredstatements="8" conditionals="4" coveredconditionals="3" methods="7" coveredmethods="7"/>
+      <file name="auth.repository.ts" path="/home/rierickson/ecommerce/user-service/src/auth/repositories/auth.repository.ts">
+        <metrics statements="8" coveredstatements="8" conditionals="4" coveredconditionals="3" methods="7" coveredmethods="7"/>
+        <line num="5" count="5" type="stmt"/>
+        <line num="6" count="6" type="cond" truecount="3" falsecount="1"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="30" count="1" type="stmt"/>
+        <line num="37" count="1" type="stmt"/>
+        <line num="44" count="1" type="stmt"/>
+        <line num="48" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.auth.strategies">
+      <metrics statements="5" coveredstatements="5" conditionals="6" coveredconditionals="6" methods="2" coveredmethods="2"/>
+      <file name="jwt.strategy.ts" path="/home/rierickson/ecommerce/user-service/src/auth/strategies/jwt.strategy.ts">
+        <metrics statements="5" coveredstatements="5" conditionals="6" coveredconditionals="6" methods="2" coveredmethods="2"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="15" count="4" type="stmt"/>
+        <line num="23" count="5" type="cond" truecount="4" falsecount="0"/>
+        <line num="24" count="3" type="stmt"/>
+        <line num="26" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.prisma">
+      <metrics statements="6" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="0"/>
+      <file name="prisma.module.ts" path="/home/rierickson/ecommerce/user-service/src/prisma/prisma.module.ts">
+        <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="9" count="0" type="stmt"/>
+      </file>
+      <file name="prisma.service.ts" path="/home/rierickson/ecommerce/user-service/src/prisma/prisma.service.ts">
+        <metrics statements="5" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="0"/>
+        <line num="6" count="11" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+        <line num="14" count="0" type="stmt"/>
+        <line num="18" count="0" type="stmt"/>
+        <line num="22" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.users">
+      <metrics statements="32" coveredstatements="31" conditionals="26" coveredconditionals="22" methods="10" coveredmethods="10"/>
+      <file name="users.controller.ts" path="/home/rierickson/ecommerce/user-service/src/users/users.controller.ts">
+        <metrics statements="12" coveredstatements="12" conditionals="16" coveredconditionals="13" methods="5" coveredmethods="5"/>
+        <line num="21" count="1" type="stmt"/>
+        <line num="22" count="6" type="cond" truecount="3" falsecount="1"/>
+        <line num="27" count="1" type="cond" truecount="3" falsecount="1"/>
+        <line num="28" count="1" type="stmt"/>
+        <line num="32" count="1" type="stmt"/>
+        <line num="33" count="1" type="stmt"/>
+        <line num="37" count="1" type="stmt"/>
+        <line num="43" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="44" count="1" type="stmt"/>
+        <line num="49" count="1" type="stmt"/>
+        <line num="50" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="51" count="1" type="stmt"/>
+      </file>
+      <file name="users.module.ts" path="/home/rierickson/ecommerce/user-service/src/users/users.module.ts">
+        <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="11" count="0" type="stmt"/>
+      </file>
+      <file name="users.service.ts" path="/home/rierickson/ecommerce/user-service/src/users/users.service.ts">
+        <metrics statements="19" coveredstatements="19" conditionals="10" coveredconditionals="9" methods="5" coveredmethods="5"/>
+        <line num="12" count="2" type="stmt"/>
+        <line num="15" count="2" type="stmt"/>
+        <line num="16" count="10" type="cond" truecount="3" falsecount="1"/>
+        <line num="19" count="6" type="stmt"/>
+        <line num="24" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="25" count="2" type="stmt"/>
+        <line num="27" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="28" count="2" type="stmt"/>
+        <line num="31" count="2" type="stmt"/>
+        <line num="32" count="2" type="stmt"/>
+        <line num="33" count="2" type="stmt"/>
+        <line num="37" count="6" type="stmt"/>
+        <line num="38" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="39" count="3" type="stmt"/>
+        <line num="43" count="2" type="stmt"/>
+        <line num="44" count="1" type="stmt"/>
+        <line num="45" count="1" type="stmt"/>
+        <line num="49" count="2" type="stmt"/>
+        <line num="50" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.users.dto">
+      <metrics statements="11" coveredstatements="11" conditionals="8" coveredconditionals="6" methods="0" coveredmethods="0"/>
+      <file name="create-user.dto.ts" path="/home/rierickson/ecommerce/user-service/src/users/dto/create-user.dto.ts">
+        <metrics statements="7" coveredstatements="7" conditionals="4" coveredconditionals="3" methods="0" coveredmethods="0"/>
+        <line num="18" count="1" type="stmt"/>
+        <line num="21" count="1" type="stmt"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="30" count="1" type="stmt"/>
+        <line num="34" count="1" type="stmt"/>
+        <line num="39" count="1" type="stmt"/>
+        <line num="43" count="1" type="cond" truecount="3" falsecount="1"/>
+      </file>
+      <file name="update-user.dto.ts" path="/home/rierickson/ecommerce/user-service/src/users/dto/update-user.dto.ts">
+        <metrics statements="4" coveredstatements="4" conditionals="4" coveredconditionals="3" methods="0" coveredmethods="0"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="28" count="1" type="cond" truecount="3" falsecount="1"/>
+      </file>
+    </package>
+    <package name="src.users.entities">
+      <metrics statements="28" coveredstatements="23" conditionals="18" coveredconditionals="10" methods="5" coveredmethods="1"/>
+      <file name="user.entity.ts" path="/home/rierickson/ecommerce/user-service/src/users/entities/user.entity.ts">
+        <metrics statements="28" coveredstatements="23" conditionals="18" coveredconditionals="10" methods="5" coveredmethods="1"/>
+        <line num="18" count="6" type="stmt"/>
+        <line num="20" count="6" type="stmt"/>
+        <line num="23" count="6" type="stmt"/>
+        <line num="26" count="6" type="stmt"/>
+        <line num="29" count="6" type="stmt"/>
+        <line num="32" count="6" type="stmt"/>
+        <line num="35" count="6" type="stmt"/>
+        <line num="38" count="6" type="stmt"/>
+        <line num="41" count="6" type="stmt"/>
+        <line num="44" count="6" type="stmt"/>
+        <line num="47" count="6" type="stmt"/>
+        <line num="50" count="6" type="stmt"/>
+        <line num="53" count="6" type="stmt"/>
+        <line num="56" count="6" type="cond" truecount="3" falsecount="1"/>
+        <line num="59" count="6" type="cond" truecount="3" falsecount="1"/>
+        <line num="69" count="0" type="stmt"/>
+        <line num="70" count="6" type="stmt"/>
+        <line num="73" count="0" type="stmt"/>
+        <line num="74" count="6" type="stmt"/>
+        <line num="77" count="18" type="stmt"/>
+        <line num="81" count="18" type="cond" truecount="1" falsecount="1"/>
+        <line num="82" count="18" type="stmt"/>
+        <line num="83" count="18" type="stmt"/>
+        <line num="84" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="85" count="0" type="stmt"/>
+        <line num="89" count="18" type="cond" truecount="1" falsecount="1"/>
+        <line num="90" count="18" type="stmt"/>
+        <line num="91" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.users.repositories">
+      <metrics statements="23" coveredstatements="23" conditionals="12" coveredconditionals="7" methods="17" coveredmethods="17"/>
+      <file name="users.repository.ts" path="/home/rierickson/ecommerce/user-service/src/users/repositories/users.repository.ts">
+        <metrics statements="23" coveredstatements="23" conditionals="12" coveredconditionals="7" methods="17" coveredmethods="17"/>
+        <line num="8" count="7" type="stmt"/>
+        <line num="9" count="18" type="cond" truecount="3" falsecount="1"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="14" count="1" type="stmt"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="30" count="1" type="stmt"/>
+        <line num="36" count="1" type="stmt"/>
+        <line num="42" count="1" type="stmt"/>
+        <line num="49" count="1" type="stmt"/>
+        <line num="56" count="1" type="stmt"/>
+        <line num="63" count="1" type="stmt"/>
+        <line num="70" count="1" type="stmt"/>
+        <line num="77" count="1" type="stmt"/>
+        <line num="84" count="1" type="stmt"/>
+        <line num="91" count="1" type="stmt"/>
+        <line num="100" count="2" type="cond" truecount="0" falsecount="2"/>
+        <line num="101" count="2" type="stmt"/>
+        <line num="103" count="2" type="stmt"/>
+        <line num="116" count="2" type="stmt"/>
+        <line num="127" count="2" type="stmt"/>
+        <line num="131" count="2" type="stmt"/>
+        <line num="138" count="1" type="stmt"/>
+        <line num="146" count="1" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
